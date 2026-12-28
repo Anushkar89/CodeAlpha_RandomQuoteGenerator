@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Random Quote Generator</string>
+    <string name="header_eyebrow">DAILY INSPIRATION</string>
+    <string name="header_title">Quote Generator</string>
+    <string name="new_quote">New Quote</string>
+    <string name="share">Share</string>
+    <string name="share_chooser_title">Share quote via</string>
+    <string name="author_format">— %1$s</string>
+    <string name="quote_counter_format">%1$d / %2$d</string>
+</resources>
